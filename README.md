@@ -116,7 +116,7 @@ Methods using all 7 variables:
 
 ## Files Structure
 
-- **`wheat_analysis.Rmd`**: Implementation, evaluation and analysis.
+- **`wheat_analysis.R`**: Implementation, evaluation and analysis, with the task structure kept as comments.
 - **`data/`**
   - **`wheat.csv`**: The measurements and variety of each kernel.
 - **`figures/`**: The figures shown in this README.
@@ -134,11 +134,11 @@ cd Unimelb_MAST90138_Wheat_Analysis
 2. Install the required R packages.
 
 ```bash
-Rscript -e 'install.packages(c("MASS", "rmarkdown"), repos = "https://cloud.r-project.org")'
+Rscript -e 'install.packages(c("MASS"), repos = "https://cloud.r-project.org")'
 ```
 
-3. Knit the R Markdown file in RStudio or using the command line.
+3. Run the R script in RStudio or using the command line.
 
 ```bash
-Rscript -e 'rmarkdown::render("wheat_analysis.Rmd")'
+Rscript wheat_analysis.R
 ```
